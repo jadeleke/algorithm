@@ -1,0 +1,79 @@
+{
+ "timestamp_utc": "2026-12-10T12:41:27Z",
+ "config_name": "pilot",
+ "config": {
+  "families": {
+   "rand": [
+    8,
+    10,
+    12,
+    14
+   ],
+   "grid": [
+    8,
+    10,
+    12,
+    14
+   ],
+   "dense": [
+    7,
+    9
+   ],
+   "neg": [
+    8,
+    10,
+    12
+   ],
+   "chain": [
+    8,
+    10,
+    12
+   ]
+  },
+  "time_trials": 5,
+  "mem_trials": 2,
+  "cap_s": 3.0,
+  "sweep_exp": 10,
+  "sweep_H": [
+   0,
+   10,
+   100,
+   1000
+  ],
+  "sweep_trials": 10,
+  "negcyc_exps": [
+   8,
+   10
+  ],
+  "negcyc_trials": 10,
+  "ablation_exp": 12,
+  "ablation_trials": 5
+ },
+ "neg_H": 100,
+ "dense_p": 0.25,
+ "python": "3.15.1 (tags/v3.15.1:c37e74c, Oct 21 2026, 06:24:08) [MSC v.1951 64 bit (AMD64)]",
+ "implementation": "CPython",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "machine": "AMD64",
+ "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+ "ram_gb": "39.4",
+ "spbench_version": "1.0.0",
+ "numpy": "2.5.5",
+ "scipy": "1.18.1",
+ "git_commit": "",
+ "git_dirty": false,
+ "timer": "time.perf_counter_ns",
+ "gc_during_timing": "disabled",
+ "seed_formula": "5242026*10^6 + family_index*10^4 + exponent*100 + trial",
+ "family_index": {
+  "rand": 1,
+  "grid": 2,
+  "dense": 3,
+  "neg": 4,
+  "chain": 5,
+  "negcyc": 6,
+  "sweep": 7,
+  "ablation": 8
+ },
+ "wall_clock_s": 283.2
+}

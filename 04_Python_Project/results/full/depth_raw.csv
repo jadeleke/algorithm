@@ -1,0 +1,16 @@
+algorithm,distribution,n,max_recursion_depth
+merge_sort,random,4096,13
+quick_sort,random,4096,8
+randomized_quick_sort,random,4096,9
+merge_sort,sorted,4096,13
+quick_sort,sorted,4096,2
+randomized_quick_sort,sorted,4096,9
+merge_sort,reverse,4096,13
+quick_sort,reverse,4096,2
+randomized_quick_sort,reverse,4096,9
+merge_sort,nearly_sorted,4096,13
+quick_sort,nearly_sorted,4096,6
+randomized_quick_sort,nearly_sorted,4096,8
+merge_sort,duplicates,4096,13
+quick_sort,duplicates,4096,4
+randomized_quick_sort,duplicates,4096,4

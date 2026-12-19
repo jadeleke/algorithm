@@ -1,0 +1,123 @@
+{
+ "rand:8": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "rand:10": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "rand:12": [
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "rand:14": [
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "grid:8": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "grid:10": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "grid:12": [
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "grid:14": [
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "dense:7": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "dense:9": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "neg:8": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "neg:10": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "neg:12": [
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "chain:8": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "chain:10": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ],
+ "chain:12": [
+  "bellman_ford",
+  "bellman_ford_early",
+  "bellman_ford_fifo",
+  "dijkstra_array",
+  "dijkstra_indexed",
+  "dijkstra_lazy"
+ ]
+}

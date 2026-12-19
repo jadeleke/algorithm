@@ -1,0 +1,63 @@
+{
+ "timestamp_utc": "2026-12-10T13:21:28Z",
+ "config_name": "pilot",
+ "config": {
+  "exponents": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "time_trials": 5,
+  "mem_trials": 2,
+  "cap_s": 3.0,
+  "naive_n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "naive_trials": 3,
+  "sweep_n": 256,
+  "sweep_rho": [
+   0.0,
+   0.01,
+   0.05,
+   0.2,
+   0.5
+  ],
+  "sweep_trials": 5
+ },
+ "python": "3.15.1 (tags/v3.15.1:c37e74c, Oct 21 2026, 06:24:08) [MSC v.1951 64 bit (AMD64)]",
+ "implementation": "CPython",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+ "ram_gb": "39.4",
+ "edbench_version": "1.0.0",
+ "rapidfuzz": "3.14.7",
+ "recursion_limit_initial": 1000,
+ "git_commit": "e01ac233a2a51aa1639ec4b8c7e73996a81fc666",
+ "git_dirty": true,
+ "timer": "time.perf_counter_ns",
+ "gc_during_timing": "disabled",
+ "seed_formula": "6262026*10^6 + family_index*10^4 + exponent*100 + trial",
+ "family_index": {
+  "rand2": 1,
+  "rand4": 2,
+  "rand26": 3,
+  "sim1": 4,
+  "sim10": 5,
+  "ident": 6,
+  "disjoint": 7,
+  "naive": 20,
+  "sweep": 21
+ },
+ "wall_clock_s": 622.3,
+ "recursion_limit_final": 2250
+}

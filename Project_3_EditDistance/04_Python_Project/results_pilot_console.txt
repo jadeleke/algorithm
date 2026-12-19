@@ -1,0 +1,85 @@
+13:21:28 E1 rand2 n=2^6 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:21:29 E1 rand2 n=2^7 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:21:29 E1 rand2 n=2^8 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:21:32 E1 rand2 n=2^9 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:21:47 E1 rand2 n=2^10 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:21:47 E1 rand4 n=2^6 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:21:47 E1 rand4 n=2^7 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:21:48 E1 rand4 n=2^8 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:21:52 E1 rand4 n=2^9 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:08 E1 rand4 n=2^10 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:08 E1 rand26 n=2^6 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:09 E1 rand26 n=2^7 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:10 E1 rand26 n=2^8 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:14 E1 rand26 n=2^9 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:33 E1 rand26 n=2^10 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:33 E1 sim1 n=2^6 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:33 E1 sim1 n=2^7 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:34 E1 sim1 n=2^8 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:37 E1 sim1 n=2^9 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:53 E1 sim1 n=2^10 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:53 E1 sim10 n=2^6 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:54 E1 sim10 n=2^7 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:54 E1 sim10 n=2^8 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:22:58 E1 sim10 n=2^9 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:15 E1 sim10 n=2^10 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:15 E1 ident n=2^6 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:16 E1 ident n=2^7 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:16 E1 ident n=2^8 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:19 E1 ident n=2^9 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:32 E1 ident n=2^10 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:32 E1 disjoint n=2^6 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:32 E1 disjoint n=2^7 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:33 E1 disjoint n=2^8 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:23:38 E1 disjoint n=2^9 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:24:00 E1 disjoint n=2^10 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+13:24:01 E1m rand2:6 done
+13:24:02 E1m rand2:7 done
+13:24:03 E1m rand2:8 done
+13:24:10 E1m rand2:9 done
+13:25:02 E1m rand2:10 done
+13:25:02 E1m rand4:6 done
+13:25:02 E1m rand4:7 done
+13:25:04 E1m rand4:8 done
+13:25:13 E1m rand4:9 done
+13:26:14 E1m rand4:10 done
+13:26:14 E1m rand26:6 done
+13:26:14 E1m rand26:7 done
+13:26:16 E1m rand26:8 done
+13:26:27 E1m rand26:9 done
+13:27:38 E1m rand26:10 done
+13:27:38 E1m sim1:6 done
+13:27:38 E1m sim1:7 done
+13:27:39 E1m sim1:8 done
+13:27:47 E1m sim1:9 done
+13:28:40 E1m sim1:10 done
+13:28:40 E1m sim10:6 done
+13:28:40 E1m sim10:7 done
+13:28:42 E1m sim10:8 done
+13:28:50 E1m sim10:9 done
+13:29:46 E1m sim10:10 done
+13:29:46 E1m ident:6 done
+13:29:46 E1m ident:7 done
+13:29:47 E1m ident:8 done
+13:29:52 E1m ident:9 done
+13:30:27 E1m ident:10 done
+13:30:27 E1m disjoint:6 done
+13:30:28 E1m disjoint:7 done
+13:30:29 E1m disjoint:8 done
+13:30:39 E1m disjoint:9 done
+13:31:47 E1m disjoint:10 done
+13:31:47 E2 n=1 done
+13:31:47 E2 n=2 done
+13:31:47 E2 n=3 done
+13:31:47 E2 n=4 done
+13:31:47 E2 n=5 done
+13:31:47 E2 n=6 done
+13:31:47 E2 n=7 done
+13:31:47 E2 n=8 done
+13:31:48 E2 n=9 done
+13:31:48 E3 rho=0.0 done
+13:31:49 E3 rho=0.01 done
+13:31:49 E3 rho=0.05 done
+13:31:50 E3 rho=0.2 done
+13:31:51 E3 rho=0.5 done
+13:31:51 finished in 622.3 s

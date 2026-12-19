@@ -1,0 +1,40 @@
+12:41:28 E1 rand n=2^8 done; active next: ['bellman_ford', 'bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:41:30 E1 rand n=2^10 done; active next: ['bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:41:34 E1 rand n=2^12 done; active next: ['bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_indexed', 'dijkstra_lazy']
+12:41:39 E1 rand n=2^14 done; active next: ['bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_indexed', 'dijkstra_lazy']
+12:41:39 E1 grid n=2^8 done; active next: ['bellman_ford', 'bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:41:41 E1 grid n=2^10 done; active next: ['bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:41:46 E1 grid n=2^12 done; active next: ['bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_indexed', 'dijkstra_lazy']
+12:42:04 E1 grid n=2^14 done; active next: ['bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_indexed', 'dijkstra_lazy']
+12:42:04 E1 dense n=2^7 done; active next: ['bellman_ford', 'bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:42:35 E1 dense n=2^9 done; active next: ['bellman_ford', 'bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:42:36 E1 neg n=2^8 done; active next: ['bellman_ford', 'bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:42:38 E1 neg n=2^10 done; active next: ['bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:42:43 E1 neg n=2^12 done; active next: ['bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:42:43 E1 chain n=2^8 done; active next: ['bellman_ford', 'bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:42:45 E1 chain n=2^10 done; active next: ['bellman_ford', 'bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:43:04 E1 chain n=2^12 done; active next: ['bellman_ford', 'bellman_ford_early', 'bellman_ford_fifo', 'dijkstra_array', 'dijkstra_indexed', 'dijkstra_lazy']
+12:43:05 E1m rand:8 done
+12:43:09 E1m rand:10 done
+12:43:20 E1m rand:12 done
+12:43:24 E1m rand:14 done
+12:43:25 E1m grid:8 done
+12:43:31 E1m grid:10 done
+12:43:44 E1m grid:12 done
+12:44:11 E1m grid:14 done
+12:44:12 E1m dense:7 done
+12:44:51 E1m dense:9 done
+12:44:51 E1m neg:8 done
+12:44:57 E1m neg:10 done
+12:45:04 E1m neg:12 done
+12:45:04 E1m chain:8 done
+12:45:07 E1m chain:10 done
+12:46:00 E1m chain:12 done
+12:46:00 E2 H=0 done
+12:46:00 E2 H=10 done
+12:46:01 E2 H=100 done
+12:46:01 E2 H=1000 done
+12:46:02 E3 n=2^8 done
+12:46:10 E3 n=2^10 done
+12:46:11 E4 done
+12:46:11 finished in 283.2 s

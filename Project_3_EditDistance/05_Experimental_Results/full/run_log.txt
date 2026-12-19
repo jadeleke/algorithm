@@ -1,0 +1,5 @@
+01:21:33 E1 rand2 n=2^6 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+01:21:33 E1 rand2 n=2^7 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+01:21:36 E1 rand2 n=2^8 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+01:21:51 E1 rand2 n=2^9 done; next ['hirschberg', 'memo', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']
+01:23:08 E1 rand2 n=2^10 done; next ['hirschberg', 'memo_shortcut', 'rapidfuzz_ref', 'tab', 'two_row']

@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-12-05T11:20:30+00:00",
+  "config_name": "pilot",
+  "config": {
+    "exponents": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "time_trials": 3,
+    "cmp_trials": 3,
+    "mem_trials": 2,
+    "cap_seconds": 4.0,
+    "depth_n": 4096
+  },
+  "base_seed": 7232026,
+  "sortbench_version": "1.0.0",
+  "git_commit": "7e1d3f348612be9e058610a4a7de08c401a55207",
+  "git_dirty": true,
+  "python": "3.15.1 (tags/v3.15.1:c37e74c, Oct 21 2026, 06:24:08) [MSC v.1951 64 bit (AMD64)]",
+  "implementation": "CPython",
+  "executable": "C:\\Users\\akdel\\Documents\\Algorithm\\04_Python_Project\\.venv\\Scripts\\python.exe",
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+  "logical_cpus": 16,
+  "recursion_limit": 1000,
+  "timer": "time.perf_counter_ns",
+  "timer_resolution_s": 1e-07,
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "finished_utc": "2026-12-05T11:33:04+00:00",
+  "total_seconds": 753.8
+}

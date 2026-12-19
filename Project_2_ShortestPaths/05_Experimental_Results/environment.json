@@ -1,0 +1,105 @@
+{
+ "timestamp_utc": "2026-12-10T12:50:52Z",
+ "config_name": "full",
+ "config": {
+  "families": {
+   "rand": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "grid": [
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   "dense": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "neg": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "chain": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  "time_trials": 20,
+  "mem_trials": 5,
+  "cap_s": 5.0,
+  "sweep_exp": 10,
+  "sweep_H": [
+   0,
+   1,
+   2,
+   5,
+   10,
+   20,
+   50,
+   100,
+   200,
+   500,
+   1000
+  ],
+  "sweep_trials": 100,
+  "negcyc_exps": [
+   8,
+   10,
+   12
+  ],
+  "negcyc_trials": 50,
+  "ablation_exp": 14,
+  "ablation_trials": 30
+ },
+ "neg_H": 100,
+ "dense_p": 0.25,
+ "python": "3.15.1 (tags/v3.15.1:c37e74c, Oct 21 2026, 06:24:08) [MSC v.1951 64 bit (AMD64)]",
+ "implementation": "CPython",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "machine": "AMD64",
+ "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+ "ram_gb": "39.4",
+ "spbench_version": "1.0.0",
+ "numpy": "2.5.5",
+ "scipy": "1.18.1",
+ "git_commit": "c0ceaebd1df26e74f3b4bede7bf493d767f086bc",
+ "git_dirty": true,
+ "timer": "time.perf_counter_ns",
+ "gc_during_timing": "disabled",
+ "seed_formula": "5242026*10^6 + family_index*10^4 + exponent*100 + trial",
+ "family_index": {
+  "rand": 1,
+  "grid": 2,
+  "dense": 3,
+  "neg": 4,
+  "chain": 5,
+  "negcyc": 6,
+  "sweep": 7,
+  "ablation": 8
+ },
+ "wall_clock_s": 5118.4
+}

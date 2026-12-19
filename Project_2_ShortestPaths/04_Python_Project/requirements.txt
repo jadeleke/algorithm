@@ -1,0 +1,7 @@
+# Requirements for the spbench study (versions used in the recorded runs).
+# The shortest-path algorithms themselves use only the Python standard library (heapq, collections, math).
+scipy>=1.11       # recorded: 1.18.1 (independent correctness oracle only: scipy.sparse.csgraph)
+numpy>=2.0        # recorded: 2.5.5  (oracle input and analysis)
+pandas>=2.0       # recorded: 3.1.2  (analysis only)
+matplotlib>=3.8   # recorded: 3.11.2 (figures only)
+pytest>=8.0       # recorded: 9.2.0  (test suite)

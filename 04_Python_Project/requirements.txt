@@ -1,0 +1,6 @@
+# Runtime requirements for the sortbench study (versions used in the recorded runs).
+# The sorting algorithms themselves use only the Python standard library.
+numpy>=2.0        # recorded: 2.5.5  (analysis only)
+pandas>=2.0       # recorded: 3.1.2  (analysis only)
+matplotlib>=3.8   # recorded: 3.11.2 (figures only)
+pytest>=8.0       # recorded: 9.2.0  (test suite)

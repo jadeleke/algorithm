@@ -1,0 +1,11 @@
+family,algorithm,last_exponent,last_median_s,predicted_next_s,reason
+rand2,memo,10,1.6145,8.815,predicted median at n=2^11 exceeds cap 5.0 s
+rand4,memo,10,1.2713,6.686,predicted median at n=2^11 exceeds cap 5.0 s
+rand26,memo,10,1.8108,10.509,predicted median at n=2^11 exceeds cap 5.0 s
+rand26,memo_shortcut,10,1.4964,8.677,predicted median at n=2^11 exceeds cap 5.0 s
+sim1,memo,10,1.2354,5.687,predicted median at n=2^11 exceeds cap 5.0 s
+sim10,memo,10,1.9285,9.42,predicted median at n=2^11 exceeds cap 5.0 s
+sim10,memo_shortcut,10,1.0945,5.074,predicted median at n=2^11 exceeds cap 5.0 s
+ident,memo,10,1.8882,9.216,predicted median at n=2^11 exceeds cap 5.0 s
+disjoint,memo,10,1.6707,7.654,predicted median at n=2^11 exceeds cap 5.0 s
+disjoint,memo_shortcut,10,1.6518,7.885,predicted median at n=2^11 exceeds cap 5.0 s

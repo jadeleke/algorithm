@@ -1,0 +1,12 @@
+exponent,algorithm,instances,detected,oracle,t_median_ms
+8,bellman_ford,50,50,50,12.8247
+8,bellman_ford_early,50,50,50,12.95845
+8,bellman_ford_fifo,50,50,50,3.35845
+8,dijkstra_lazy,50,0,50,0.2339
+10,bellman_ford,50,50,50,246.7757
+10,bellman_ford_early,50,50,50,249.0109
+10,bellman_ford_fifo,50,50,50,96.9367
+10,dijkstra_lazy,50,0,50,1.4522
+12,bellman_ford_early,50,50,50,5512.50115
+12,bellman_ford_fifo,50,50,50,3238.5583
+12,dijkstra_lazy,50,0,50,7.10705

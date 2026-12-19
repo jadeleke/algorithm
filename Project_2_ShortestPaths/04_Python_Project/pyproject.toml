@@ -1,0 +1,9 @@
+[project]
+name = "spbench"
+version = "1.0.0"
+description = "CICS 723: reproducible comparison of Dijkstra and Bellman-Ford variants in CPython"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

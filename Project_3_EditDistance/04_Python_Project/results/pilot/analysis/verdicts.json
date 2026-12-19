@@ -1,0 +1,62 @@
+{
+ "P1": {
+  "ok": true,
+  "evidence": "1,527 of 1,527 runs correct; 42/42 scripts valid",
+  "text": "All strategies correct; scripts valid and optimal"
+ },
+ "P2": {
+  "ok": true,
+  "evidence": "cells, states and calls equal the formulas on every run",
+  "text": "Exact cells, states and calls of TAB, TWO-ROW, MEMO"
+ },
+ "P3": {
+  "ok": true,
+  "evidence": "175/175 runs exact",
+  "text": "HIRSCHBERG cells = (2n − 1)n"
+ },
+ "P4": {
+  "ok": true,
+  "evidence": "calls exact on 27/27; last time ratio 5.44",
+  "text": "NAIVE calls = (3 Del − 1)/2; ≈ 5.8× per character"
+ },
+ "P8": {
+  "ok": true,
+  "evidence": "ratio 5.5–11.2",
+  "text": "MEMO ≥ 2× TAB everywhere"
+ },
+ "P9": {
+  "ok": false,
+  "evidence": "TWO-ROW/TAB 0.88–1.06",
+  "text": "TWO-ROW no slower than TAB"
+ },
+ "P10": {
+  "ok": true,
+  "evidence": "HIRSCHBERG/TWO-ROW 1.90–2.24",
+  "text": "HIRSCHBERG / TWO-ROW in [1.5, 2.5]"
+ },
+ "P11": {
+  "ok": false,
+  "evidence": "largest spread 19.2%",
+  "text": "Alphabet changes TAB time < 15%"
+ },
+ "P6": {
+  "ok": false,
+  "evidence": "15 of 34 outside",
+  "text": "Time slopes in [1.85, 2.15]"
+ },
+ "P7": {
+  "ok": false,
+  "evidence": "7 of 28 outside",
+  "text": "Memory slopes: quadratic for TAB/MEMO, linear for TWO-ROW/HIRSCHBERG"
+ },
+ "P5": {
+  "ok": true,
+  "evidence": "exact on ident/disjoint; random shares within ±0.05",
+  "text": "MEMO-SC shares: n + 1, (n + 1)², 1 − 1/|Σ|, > 50% on similar pairs"
+ },
+ "P12": {
+  "ok": false,
+  "evidence": "share 0.43 at 1%, 0.72 at 50%",
+  "text": "Sweep: n + 1 at ρ = 0, > 50% from 1%, < 0.85, faster only at ρ ≤ 0.25%"
+ }
+}

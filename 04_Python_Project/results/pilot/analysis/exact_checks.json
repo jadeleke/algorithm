@@ -1,0 +1,9 @@
+{
+  "deterministic_exact_runs": 102,
+  "deterministic_exact_matches": 102,
+  "mergesort_runs_in_pow2_bounds": 165,
+  "mergesort_runs_total": 165,
+  "duplicates_quicksort_min_c_over_n2": 0.0501088909804821,
+  "duplicates_lower_bound_violations": 0,
+  "duplicates_runs_checked": 45
+}

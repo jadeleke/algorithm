@@ -1,0 +1,6 @@
+family,algorithm,last_exponent,last_median_s,predicted_next_s,reason
+rand,bellman_ford,10,0.2638,4.422,predicted median at n=2^12 exceeds cap 3.0 s
+rand,dijkstra_array,12,0.5869,10.557,predicted median at n=2^14 exceeds cap 3.0 s
+grid,bellman_ford,10,0.3034,6.298,predicted median at n=2^12 exceeds cap 3.0 s
+grid,dijkstra_array,12,0.5559,10.129,predicted median at n=2^14 exceeds cap 3.0 s
+neg,bellman_ford,10,0.2661,3.817,predicted median at n=2^12 exceeds cap 3.0 s

@@ -1,0 +1,33 @@
+﻿Key,Identifier,Verification result,Date
+Bannister & Eppstein (2012),10.1137/1.9781611973020.6,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Bast et al. (2016),10.1007/978-3-319-49487-6_2,"Crossref matched authors, year, title, pages; editors and LNCS volume number are not in Crossref and were taken from standard catalogue knowledge (re-check against the Springer page)",2026-12-10
+Bellman (1958),10.1090/qam/102435,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Bernstein et al. (2022),10.1109/FOCS54457.2022.00063,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Cherkassky et al. (1996),10.1007/BF02592101,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Cormen et al. (2009),ISBN 978-0-262-03384-8,Local PDF copy read; section and page numbers checked against it (printed page + 21 = PDF page),2026-12-10
+Dial (1969),10.1145/363269.363610,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Dijkstra (1959),10.1007/BF01386390,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Duan et al. (2025),10.1145/3717823.3718179,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Fineman (2024),10.1145/3618260.3649614,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Ford (1956),RAND P-923,"Publisher page returned HTTP 200 on 10 Dec 2026; title, author, year and series number matched",2026-12-10
+Fredman & Tarjan (1987),10.1145/28869.28874,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Georges et al. (2007),10.1145/1297027.1297033,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Gilbert (1959),10.1214/aoms/1177706098,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Goldberg & Radzik (1993),10.1016/0893-9659(93)90022-F,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Goldberg (1995),10.1137/S0097539792231179,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Haeupler et al. (2024),10.1109/FOCS61266.2024.00125,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+"Johnson, D. B. (1973)",10.1145/321765.321768,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+"Johnson, D. B. (1977)",10.1145/321992.321993,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+"Johnson, D. S. (2002)",10.1090/dimacs/059/11,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Kalibera & Jones (2013),10.1145/2464157.2464160,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Larkin et al. (2014),10.1137/1.9781611973198.7,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+McGeoch (2012),10.1017/CBO9780511843747,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Mehlhorn & Sanders (2008),10.1007/978-3-540-77978-0,"Crossref matched title, year, publisher (book record lists no authors; authors from standard catalogue knowledge)",2026-12-10
+Mytkowicz et al. (2009),10.1145/1508284.1508275,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Python Software Foundation (n.d.-a),https://docs.python.org/3/library/heapq.html,URL returned HTTP 200 on 10 Dec 2026,2026-12-10
+Python Software Foundation (n.d.-b),https://docs.python.org/3/library/tracemalloc.html,URL returned HTTP 200 on 10 Dec 2026,2026-12-10
+Schrijver (2012),10.4171/dms/6/19,"Crossref matched author, year, title, pages; editor name not in Crossref (re-check against the EMS Press page)",2026-12-10
+Tarjan (1983),10.1137/1.9781611970265,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Thorup (1999),10.1145/316542.316548,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Virtanen et al. (2020),10.1038/s41592-019-0686-2,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Yen (1970),10.1090/qam/253822,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10

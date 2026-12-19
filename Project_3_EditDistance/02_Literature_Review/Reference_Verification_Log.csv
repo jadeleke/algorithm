@@ -1,0 +1,33 @@
+﻿Key,Identifier,Verification result,Date
+Abboud et al. (2015),10.1109/FOCS.2015.14,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Bachmann (2025),https://github.com/rapidfuzz/RapidFuzz,URL returned HTTP 200 on 10 Dec 2026; version and author taken from the installed package metadata (pip show rapidfuzz),2026-12-10
+Backurs & Indyk (2018),10.1137/15M1053128,"Crossref metadata matched (authors, year, title, venue, pages); conference version STOC 2015, pp. 51–58, https://doi.org/10.1145/2746539.2746612, also verified",2026-12-10
+Bellman (1957),Reprint DOI 10.1515/9781400835386 (2010),"Crossref record of the 2010 Princeton reprint matched (author, title, publisher)",2026-12-10
+Bringmann & Künnemann (2015),10.1109/FOCS.2015.15,"Crossref metadata matched (authors, year, title, venue, pages) (Crossref spells the second author 'Kunnemann')",2026-12-10
+Cormen et al. (2009),ISBN 978-0-262-03384-8,Local PDF copy read; section and page numbers checked against it (printed page + 21 = PDF page),2026-12-10
+Damerau (1964),10.1145/363958.363994,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Georges et al. (2007),10.1145/1297027.1297033,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Gusfield (1997),10.1017/CBO9780511574931,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Hirschberg (1975),10.1145/360825.360861,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Hirschberg (1977),10.1145/322033.322044,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+"Johnson, D. S. (2002)",10.1090/dimacs/059/11,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Kalibera & Jones (2013),10.1145/2464157.2464160,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Kruskal (1983),10.1137/1025045,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Landau & Vishkin (1989),10.1016/0196-6774(89)90010-2,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Levenshtein (1966),No DOI,No DOI exists; bibliographic details checked against standard catalogue records (re-check volume and pages against a library catalogue),2026-12-10
+Masek & Paterson (1980),10.1016/0022-0000(80)90002-1,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+McGeoch (2012),10.1017/CBO9780511843747,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Michie (1968),10.1038/218019a0,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Myers & Miller (1988),10.1093/bioinformatics/4.1.11,"Crossref metadata matched (authors, year, title, venue, pages) (journal then titled CABIOS)",2026-12-10
+Myers (1986),10.1007/BF01840446,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Myers (1999),10.1145/316542.316550,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Mytkowicz et al. (2009),10.1145/1508284.1508275,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Navarro (2001),10.1145/375360.375365,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Needleman & Wunsch (1970),10.1016/0022-2836(70)90057-4,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Python Software Foundation (n.d.-a),https://docs.python.org/3/library/functools.html,URL returned HTTP 200 on 10 Dec 2026,2026-12-10
+Python Software Foundation (n.d.-b),https://docs.python.org/3/library/sys.html,URL returned HTTP 200 on 10 Dec 2026,2026-12-10
+Python Software Foundation (n.d.-c),https://docs.python.org/3/library/tracemalloc.html,URL returned HTTP 200 on 10 Dec 2026,2026-12-10
+Sellers (1974),10.1137/0126070,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Ukkonen (1985a),10.1016/S0019-9958(85)80046-2,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Ukkonen (1985b),10.1016/0196-6774(85)90023-9,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10
+Wagner & Fischer (1974),10.1145/321796.321811,"Crossref metadata matched (authors, year, title, venue, pages)",2026-12-10

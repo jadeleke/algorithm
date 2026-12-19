@@ -1,0 +1,282 @@
+{
+ "rand2:6": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand2:7": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand2:8": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand2:9": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand2:10": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand4:6": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand4:7": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand4:8": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand4:9": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand4:10": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand26:6": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand26:7": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand26:8": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand26:9": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "rand26:10": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim1:6": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim1:7": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim1:8": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim1:9": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim1:10": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim10:6": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim10:7": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim10:8": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim10:9": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "sim10:10": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "ident:6": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "ident:7": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "ident:8": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "ident:9": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "ident:10": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "disjoint:6": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "disjoint:7": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "disjoint:8": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "disjoint:9": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ],
+ "disjoint:10": [
+  "hirschberg",
+  "memo",
+  "memo_shortcut",
+  "rapidfuzz_ref",
+  "tab",
+  "two_row"
+ ]
+}

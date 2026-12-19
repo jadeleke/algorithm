@@ -1,0 +1,6 @@
+algorithm,distribution,first_n_not_run,reason
+quick_sort,sorted,16384,predicted median 14.57s > cap 4.0s
+quick_sort,reverse,16384,predicted median 9.09s > cap 4.0s
+quick_sort,nearly_sorted,262144,predicted median 5.92s > cap 4.0s
+quick_sort,duplicates,32768,predicted median 4.02s > cap 4.0s
+randomized_quick_sort,duplicates,65536,predicted median 15.70s > cap 4.0s
